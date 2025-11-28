@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Escape Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen" class="screen">
+            <div class="hogwarts-header">
+                <h1>🏰 Hogwarts Escape Room 🏰</h1>
+                <p class="subtitle">You've been locked in Professor Snape's Potions Classroom!</p>
+                <p>Use your wits and magic to escape before detention ends!</p>
+            </div>
+            <button id="start-btn">Begin Your Escape</button>
+        </div>
+
+        <div id="game-screen" class="screen hidden">
+            <div id="room">
+                <div id="instructions">
+                    <h2>⚗️ Potions Classroom</h2>
+                    <p id="progress-text">Find clues and magical items to unlock the door!</p>
+                    <div id="spell-section" class="hidden">
+                        <label for="spell-input">Cast a spell:</label>
+                        <input type="text" id="spell-input" placeholder="Type spell name...">
+                        <button id="cast-spell-btn">Cast</button>
+                    </div>
+                    <div id="riddle-section" class="hidden">
+                        <p id="riddle-text"></p>
+                        <input type="text" id="riddle-answer" placeholder="Your answer...">
+                        <button id="submit-riddle">Submit</button>
+                    </div>
+                </div>
+                <div id="inventory">
+                    <h3>🧙 Inventory</h3>
+                    <div id="items"></div>
+                    <div id="clues-found">
+                        <h4>Clues Found:</h4>
+                        <div id="clues-list"></div>
+                    </div>
+                </div>
+                <div id="room-objects">
+                    <div class="object" id="cauldron" data-item="cauldron">⚗️ Cauldron</div>
+                    <div class="object" id="bookshelf" data-item="bookshelf">📚 Ancient Books</div>
+                    <div class="object" id="portrait" data-item="portrait">🖼️ Moving Portrait</div>
+                    <div class="object" id="chest" data-item="chest">📦 Locked Chest</div>
+                    <div class="object" id="potion-shelf" data-item="potions">🧪 Potion Shelf</div>
+                    <div class="object" id="blackboard" data-item="blackboard">📝 Blackboard</div>
+                    <div class="object" id="door" data-item="door">🚪 Classroom Door</div>
+                    <div class="object" id="wand-stand" data-item="wand">🪄 Wand Stand</div>
+                </div>
+                <div id="message-box" class="hidden"></div>
+            </div>
+        </div>
+
+        <div id="end-screen" class="screen hidden">
+            <div id="balloon-container">
+                <div id="balloon">
+                    <div id="balloon-string"></div>
+                    <div id="balloon-message">Congratulations!<br>You Escaped Hogwarts! 🎉<br>Mischief Managed! as a true Gryffindor! you earned a task for your house!</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
